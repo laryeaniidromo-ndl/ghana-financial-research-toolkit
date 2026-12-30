@@ -1,6 +1,5 @@
 import pytest
-from src.finance import dcf_enterprise_value, financial_ratios
-
+from finance import dcf_enterprise_value, financial_ratios
 
 def test_financial_ratios():
     result = financial_ratios(1000, 400, 500, 250, 300, 700)

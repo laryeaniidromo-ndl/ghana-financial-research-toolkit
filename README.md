@@ -1,68 +1,52 @@
-# Ghana Financial Research Toolkit
+Ghana Financial Research Toolkit
 
-A small, open-source starter project for transparent financial analysis and research workflows. It currently includes reusable Python functions for common financial ratios, discounted cash flow (DCF) valuation, and a simple Streamlit interface.
+An open-source Python project designed to simplify financial analysis, company valuation and investment research, with a focus on emerging markets.
 
-## Why this project?
+Project Overview
 
-Financial analysis often involves repeating calculations across company reports and spreadsheets. This toolkit aims to make a few foundational calculations easier to reproduce, inspect, and explain. It is an educational prototype, not investment advice and not a source of verified Ghanaian market data.
+This project provides accessible tools for performing fundamental financial analysis and valuation. It aims to make financial calculations more transparent, repeatable and easier to understand.
 
-## Current features
+Features
 
-- Calculate selected profitability, liquidity, and leverage ratios.
-- Estimate enterprise value using a basic discounted cash flow model.
-- Explore assumptions through a simple Streamlit interface.
-- Run automated tests for core calculations.
+* Financial ratio analysis
+* Discounted Cash Flow (DCF) valuation
+* Gross profit margin calculations
+* Current ratio calculations
+* Debt-to-equity analysis
+* Interactive financial analysis dashboard
 
-## Quick start
+Technologies
 
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux:
-source .venv/bin/activate
+* Python
+* Streamlit
+* Pandas
+* Pytest
+
+Getting Started
+
+Install the required dependencies:
 
 pip install -r requirements.txt
+
+Launch the application:
+
 streamlit run app.py
-```
 
-## Project structure
+Project Structure
 
-```text
-ghana-financial-research-toolkit/
-├── app.py
-├── src/
-│   └── finance.py
-├── tests/
-│   └── test_finance.py
-├── requirements.txt
-└── README.md
-```
+* app.py – Interactive application
+* finance.py – Financial calculations and valuation functions
+* test_finance.py – Automated tests
+* requirements.txt – Project dependencies
 
-## Example
+Future Development
 
-```python
-from src.finance import dcf_enterprise_value
+* Financial statement data analysis
+* DCF sensitivity analysis
+* Ghanaian economic and financial market data integration
+* AI-assisted financial research
+* Automated financial reporting
 
-value = dcf_enterprise_value(
-    free_cash_flows=[100, 110, 120, 130, 140],
-    discount_rate=0.12,
-    terminal_growth_rate=0.04,
-)
-print(round(value, 2))
-```
+Disclaimer
 
-## Roadmap
-
-- Add CSV upload and data validation.
-- Add clearly sourced Ghana macroeconomic and listed-company datasets.
-- Add sensitivity tables for DCF assumptions.
-- Add explainable AI-assisted summaries with source references.
-- Improve tests, documentation, and error handling.
-
-## Data and limitations
-
-The project does not currently download live market data or connect to an AI model. Users must supply their own figures. Outputs depend on input quality and assumptions. This prototype is for learning and research support only.
-
-## Contributing
-
-Issues, suggestions, and pull requests are welcome. Please include sources for any added financial or market datasets.
+This project is an educational and research prototype. It does not constitute investment advice.

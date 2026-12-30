@@ -1,5 +1,5 @@
 import streamlit as st
-from src.finance import dcf_enterprise_value, financial_ratios
+from finance import dcf_enterprise_value, financial_ratios
 
 st.set_page_config(page_title="Ghana Financial Research Toolkit", page_icon="📊")
 st.title("Ghana Financial Research Toolkit")
